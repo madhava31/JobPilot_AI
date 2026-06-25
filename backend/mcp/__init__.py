@@ -1,0 +1,2 @@
+"""JobPilot AI MCP facade."""
+
